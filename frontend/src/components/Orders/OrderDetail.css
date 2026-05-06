@@ -1,0 +1,296 @@
+/* ===== Order Detail Modal ===== */
+
+.order-detail__backdrop {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.45);
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-end;
+  z-index: 100;
+}
+
+.order-detail__panel {
+  width: 480px;
+  max-width: 100vw;
+  height: 100vh;
+  background-color: #ffffff;
+  box-shadow: -4px 0 24px rgba(0, 0, 0, 0.15);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+/* ===== Panel Header ===== */
+
+.order-detail__panel-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 24px;
+  border-bottom: 1px solid #e0e0e0;
+  background-color: #f8f9fa;
+  flex-shrink: 0;
+}
+
+.order-detail__panel-title {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: #1a1a2e;
+  margin: 0;
+}
+
+.order-detail__close-btn {
+  background: none;
+  border: none;
+  font-size: 1.1rem;
+  color: #6b7280;
+  cursor: pointer;
+  padding: 4px 8px;
+  border-radius: 4px;
+  line-height: 1;
+  transition: background-color 0.15s, color 0.15s;
+}
+
+.order-detail__close-btn:hover {
+  background-color: #e5e7eb;
+  color: #1a1a2e;
+}
+
+.order-detail__close-btn:focus {
+  outline: 2px solid #4f46e5;
+  outline-offset: 2px;
+}
+
+/* ===== Panel Body ===== */
+
+.order-detail__panel-body {
+  flex: 1;
+  overflow-y: auto;
+  padding: 24px;
+}
+
+/* ===== States ===== */
+
+.order-detail__loading {
+  text-align: center;
+  color: #6b7280;
+  font-size: 0.95rem;
+  padding: 48px 0;
+}
+
+.order-detail__error {
+  color: #dc2626;
+  background-color: #fef2f2;
+  border: 1px solid #fecaca;
+  border-radius: 8px;
+  padding: 14px 18px;
+  font-size: 0.9rem;
+}
+
+/* ===== Sections ===== */
+
+.order-detail__section {
+  margin-bottom: 24px;
+}
+
+.order-detail__section:last-child {
+  margin-bottom: 0;
+}
+
+.order-detail__section-title {
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #9ca3af;
+  margin: 0 0 12px 0;
+  padding-bottom: 6px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+/* ===== Detail Rows ===== */
+
+.order-detail__row {
+  display: flex;
+  gap: 12px;
+  padding: 8px 0;
+  border-bottom: 1px solid #f9fafb;
+  font-size: 0.875rem;
+}
+
+.order-detail__row:last-child {
+  border-bottom: none;
+}
+
+.order-detail__label {
+  flex: 0 0 160px;
+  color: #6b7280;
+  font-weight: 500;
+}
+
+.order-detail__value {
+  flex: 1;
+  color: #1a1a2e;
+  word-break: break-word;
+}
+
+/* ===== Status Badge (reused from OrderList) ===== */
+
+.status-badge {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 12px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.status-badge--new {
+  background-color: #e0f2fe;
+  color: #0369a1;
+}
+
+.status-badge--assigned {
+  background-color: #fef9c3;
+  color: #854d0e;
+}
+
+.status-badge--in-progress {
+  background-color: #fce7f3;
+  color: #9d174d;
+}
+
+.status-badge--job-done {
+  background-color: #dcfce7;
+  color: #166534;
+}
+
+.status-badge--reviewed {
+  background-color: #ede9fe;
+  color: #5b21b6;
+}
+
+.status-badge--closed {
+  background-color: #f3f4f6;
+  color: #6b7280;
+}
+
+/* ===== Edit button in header ===== */
+
+.order-detail__header-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.order-detail__edit-btn {
+  background-color: #4f46e5;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  padding: 6px 14px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.15s;
+}
+
+.order-detail__edit-btn:hover {
+  background-color: #4338ca;
+}
+
+/* ===== Edit form fields ===== */
+
+.order-detail__field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 10px 0;
+  border-bottom: 1px solid #f9fafb;
+  font-size: 0.875rem;
+}
+
+.order-detail__field:last-child {
+  border-bottom: none;
+}
+
+.order-detail__field-label {
+  color: #6b7280;
+  font-weight: 500;
+  font-size: 0.875rem;
+}
+
+.order-detail__field-input {
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  padding: 8px 10px;
+  font-size: 0.875rem;
+  color: #1a1a2e;
+  background: #ffffff;
+  outline: none;
+  transition: border-color 0.15s;
+}
+
+.order-detail__field-input:focus {
+  border-color: #4f46e5;
+  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.1);
+}
+
+.order-detail__field-textarea {
+  resize: vertical;
+  min-height: 72px;
+  font-family: inherit;
+}
+
+/* ===== Save / Cancel actions ===== */
+
+.order-detail__edit-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 24px;
+}
+
+.order-detail__save-btn {
+  flex: 1;
+  background-color: #4f46e5;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 0;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.15s;
+}
+
+.order-detail__save-btn:hover:not(:disabled) {
+  background-color: #4338ca;
+}
+
+.order-detail__save-btn:disabled {
+  background-color: #a5b4fc;
+  cursor: not-allowed;
+}
+
+.order-detail__cancel-btn {
+  flex: 1;
+  background-color: #ffffff;
+  color: #374151;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  padding: 10px 0;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.15s;
+}
+
+.order-detail__cancel-btn:hover:not(:disabled) {
+  background-color: #f3f4f6;
+}
+
+.order-detail__cancel-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}

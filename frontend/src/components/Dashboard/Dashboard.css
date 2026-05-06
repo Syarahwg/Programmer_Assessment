@@ -1,0 +1,42 @@
+/* ===== Dashboard ===== */
+
+.dashboard {
+  padding: 24px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.dashboard__title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #1a1a2e;
+  margin: 0 0 24px 0;
+}
+
+.dashboard__loading {
+  text-align: center;
+  color: #6b7280;
+  font-size: 1rem;
+  padding: 48px 0;
+}
+
+.dashboard__error {
+  text-align: center;
+  color: #dc2626;
+  background-color: #fef2f2;
+  border: 1px solid #fecaca;
+  border-radius: 8px;
+  padding: 16px 24px;
+  font-size: 0.95rem;
+}
+
+.dashboard__cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.dashboard__recent {
+  /* RecentOrdersTable handles its own card styling */
+}

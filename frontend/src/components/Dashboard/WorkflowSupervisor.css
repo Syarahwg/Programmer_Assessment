@@ -1,0 +1,116 @@
+/* ===== AI Workflow Supervisor ===== */
+
+.workflow-supervisor {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
+  margin-top: 32px;
+  overflow: hidden;
+}
+
+.workflow-supervisor__title {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #1a1a2e;
+  margin: 0;
+  padding: 16px 20px;
+  border-bottom: 1px solid #e5e7eb;
+  background: #f9fafb;
+}
+
+/* ── Status messages ── */
+
+.workflow-supervisor__loading {
+  color: #6b7280;
+  font-size: 0.9rem;
+  padding: 20px;
+  margin: 0;
+}
+
+.workflow-supervisor__error {
+  background-color: #fef2f2;
+  border: 1px solid #fecaca;
+  border-radius: 8px;
+  color: #dc2626;
+  font-size: 0.88rem;
+  margin: 16px 20px;
+  padding: 10px 14px;
+}
+
+.workflow-supervisor__no-anomalies {
+  color: #16a34a;
+  font-size: 0.95rem;
+  font-weight: 500;
+  padding: 20px;
+  margin: 0;
+}
+
+/* ── Anomaly list ── */
+
+.workflow-supervisor__list {
+  list-style: none;
+  margin: 0;
+  padding: 12px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.workflow-supervisor__item {
+  background-color: #fffbeb;
+  border: 1px solid #fcd34d;
+  border-left: 4px solid #f59e0b;
+  border-radius: 8px;
+  padding: 12px 14px;
+}
+
+.workflow-supervisor__item-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 6px;
+}
+
+.workflow-supervisor__order-no {
+  font-weight: 700;
+  font-size: 0.9rem;
+  color: #1f2937;
+}
+
+.workflow-supervisor__badge {
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  padding: 2px 8px;
+  border-radius: 999px;
+}
+
+.workflow-supervisor__badge--price_anomaly {
+  background-color: #fee2e2;
+  color: #b91c1c;
+}
+
+.workflow-supervisor__badge--missing_documentation {
+  background-color: #fef3c7;
+  color: #92400e;
+}
+
+.workflow-supervisor__item-body {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.workflow-supervisor__technician {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #374151;
+}
+
+.workflow-supervisor__description {
+  font-size: 0.85rem;
+  color: #6b7280;
+  margin: 0;
+}
